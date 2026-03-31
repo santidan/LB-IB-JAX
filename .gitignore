@@ -1,0 +1,6 @@
+.venv
+.venv/*
+
+# Python packaging metadata
+*.egg-info
+
